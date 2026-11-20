@@ -279,7 +279,7 @@ function buildEmailHtml(rates, dateLabel) {
       <tr style="border-bottom:1px solid #f1f5f9;">
         <td style="padding:12px 20px;font-weight:bold;font-size:16px;width:70px;">${c}</td>
         <td style="padding:12px 20px;font-size:13px;color:#64748b;">${unit}</td>
-        <td style="padding:12px 20px;text-align:right;font-size:16px;color:#1a56db;font-weight:600;">${Number(d.rate).toLocaleString('ko-KR', { maximumFractionDigits: 4 })} 원</td>
+        <td style="padding:12px 20px;text-align:right;font-size:16px;color:#111827;font-weight:600;">${Number(d.rate).toLocaleString('ko-KR', { maximumFractionDigits: 4 })} 원</td>
         <td style="padding:12px 20px;text-align:right;font-size:13px;color:#475569;">${changeCell}</td>
       </tr>`;
   }).join('');
